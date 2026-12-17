@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Pinyon;src:url(fonts/PinyonScript-Regular.ttf)}
+@font-face{font-family:Ruqaa;src:url(fonts/ArefRuqaa-Bold.ttf)}
+@font-face{font-family:Corm;src:url(fonts/CormorantGaramond.ttf)}
+html,body{margin:0;padding:0}svg{display:block}
+</style></head><body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="2532" viewBox="0 0 1170 2532">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff6d2"/><stop offset=".55" stop-color="#fdedb4"/><stop offset="1" stop-color="#f9e39c"/>
+  </linearGradient>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#000" flood-opacity=".22"/></filter>
+  <symbol id="spark" viewBox="-10 -10 20 20"><path d="M0 -10 L2 -2 10 0 2 2 0 10 -2 2 -10 0 -2 -2Z"/></symbol>
+  <symbol id="heart" viewBox="-12 -11 24 22"><path d="M0 -4 c-5-9 -16-5 -11 4 l11 10 11-10 c5-9 -6-13 -11-4z"/></symbol>
+</defs>
+<rect width="1170" height="2532" fill="url(#bg)"/>
+
+<!-- top area (0-760) left clear for the iOS clock -->
+
+<!-- small arabic -->
+<text x="585" y="830" font-family="Ruqaa" font-size="66" fill="#111" text-anchor="middle">شزيلا</text>
+
+<!-- main aesthetic name -->
+<text x="585" y="1000" font-family="Pinyon" font-size="200" fill="#111" text-anchor="middle">Shazeela</text>
+
+<!-- flourish line with heart -->
+<g stroke="#111" stroke-width="2.2" fill="none" stroke-linecap="round">
+  <path d="M340 1098 C430 1083 505 1100 560 1096"/>
+  <path d="M610 1096 C665 1100 740 1083 830 1098"/>
+</g>
+<use href="#heart" x="573" y="1085" width="24" height="22" fill="#111"/>
+<text x="585" y="1150" font-family="Corm" font-weight="500" font-size="26" letter-spacing="14" fill="#111" text-anchor="middle">SHAZEELA</text>
+
+<!-- sparkles -->
+<g fill="none" stroke="#111" stroke-width="1.6">
+  <use href="#spark" x="165" y="870" width="46" height="46"/>
+  <use href="#spark" x="215" y="925" width="24" height="24"/>
+  <use href="#spark" x="960" y="935" width="40" height="40"/>
+  <use href="#spark" x="945" y="880" width="22" height="22"/>
+</g>
+<use href="#heart" x="990" y="895" width="22" height="20" fill="#111"/>
+
+<!-- photo -->
+<image href="shazeela-cutout.png" x="-25" y="1175" width="1224" height="1481" filter="url(#sh)"/>
+</svg></body></html>
