@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Gang Melati</title>
+<meta name="claude:search" content="Gang Melati, game simulasi kehidupan 3D berbahasa Indonesia di sebuah gang kampung. Pemain membuat warga, memenuhi kebutuhannya, bekerja, berteman dengan tetangga, serta membangun dan mengisi rumah. Tampilan low-poly berwarna cerah dengan siang dan malam. Life simulation game, life sim, house builder.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="c" aria-label="Rumah dan gang dalam tampilan 3D"></canvas>
+<div id="over" aria-hidden="true"></div>
+
+<section id="intro">
+  <header><h1>Gang Melati</h1><p>Rumah kecil, tetangga ramai, dan hidup yang kamu atur sendiri.</p></header>
+  <form id="maker"></form>
+</section>
+
+<div id="hud">
+  <div id="clock"><div><b id="day"></b><span id="time"></span></div><div id="speeds" role="group" aria-label="Kecepatan waktu"></div></div>
+  <div id="purse"><b id="money"></b><button id="billbtn" hidden></button></div>
+  <div id="cams"></div>
+  <div id="panel"><div id="faces"></div><div id="main"><div id="queue"></div><nav id="tabs"></nav><div id="tab"></div></div></div>
+  <div id="acts"></div>
+</div>
+<div id="build" hidden></div>
+<div id="objbar" hidden></div>
+<div id="toasts" role="status"></div>
+<div id="menu" hidden></div>
+<div id="modal" hidden></div>
+<noscript>Game ini membutuhkan JavaScript.</noscript>
+
+<script src="lib/three.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/models.js"></script>
+<script src="js/world.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/build.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
